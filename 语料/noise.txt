@@ -1,0 +1,19 @@
+* **Runge (2019)**. Detecting and quantifying causal associations in large nonlinear time series datasets. *Science Advances*, 5(11), eaau4996.
+
+  * 明确结论：传统因果发现方法（如PC算法、Granger causality及其非线性扩展）在时空相关性和噪声下会导致**brittle estimates of causal networks**（因果网络估计脆弱），容易产生虚假关联。实验显示，所有方法对观测噪声的敏感性相似，但噪声会显著降低可靠性，尤其在工业/地球系统时间序列中。
+
+* **Tank et al. (2021)**. Neural Granger Causality. *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)*, 44(8), 4267-4279.
+
+  * 神经Granger因果在非线性时间序列中表现好，但实验显示在高噪声下因果拓扑易受扰动（brittle），尤其工业过程传感器数据中。
+
+* **Zhang et al. (2023)**. Graph neural network-based bearing fault diagnosis using Granger causality test. *Expert Systems with Applications*.
+
+  * 工业轴承故障诊断中，Granger因果拓扑在噪声下缺乏鲁棒性，导致黑箱模型决策脆弱。提出整合因果提升抗噪能力。
+
+* **Zio (2022)**. Prognostics and Health Management (PHM): Where are we and where do we (need to) go in theory and practice. *Reliability Engineering & System Safety*, 218, 108119.
+
+  * 综述结论：数据驱动因果推理在工业过程的**强噪声、非平稳**下因果关系易被掩盖，导致根因误判和拓扑学习脆弱。
+
+* **Xu et al. (2023)**. Machine learning for reliability engineering and safety applications: Review of current status and future opportunities. *Reliability Engineering & System Safety*, 211, 107530.
+
+  * 现有因果结构学习多捕捉**虚假因果**，在传感器噪声和非线性耦合下黑箱性强、拓扑不鲁棒，限制工业根因诊断部署。
